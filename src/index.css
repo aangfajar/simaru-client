@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* --- REACT CALENDAR DARK MODE --- */
+.react-calendar {
+  background-color: #1e1e1e !important;
+  color: #fff !important;
+  border: 1px solid #374151 !important;
+  border-radius: 0.75rem;
+  font-family: sans-serif;
+  width: 100% !important;
+  padding: 1rem;
+}
+.react-calendar__navigation button {
+  color: #fff !important;
+  min-width: 44px;
+  background: none;
+  font-size: 16px;
+  margin-top: 8px;
+}
+.react-calendar__navigation button:enabled:hover,
+.react-calendar__navigation button:enabled:focus {
+  background-color: #374151 !important;
+  border-radius: 8px;
+}
+.react-calendar__month-view__days__day {
+  color: #d1d5db;
+}
+.react-calendar__month-view__days__day--weekend {
+  color: #f87171 !important; /* Merah muda pas weekend */
+}
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: #3b82f6 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+.react-calendar__tile--now {
+  background: #374151 !important;
+  border-radius: 8px;
+}
+.react-calendar__tile--active {
+  background: #2563eb !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+/* TANDA MERAH (Dot) untuk tanggal yang ada booking */
+.booked-date {
+  position: relative;
+}
+.booked-date::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background-color: #f97316; /* Ganti jadi Oranye (Orange-500) */
+  border-radius: 50%;
+}
